@@ -2,7 +2,7 @@
   "schema": "AIO.weather.oficial/v1",
   "site": "car01",
   "geocode": "2504074",
-  "ts": "2026-12-04T17:11:24+00:00",
+  "ts": "2026-12-04T23:59:10+00:00",
   "fonte": "INMET estação A387 (SANTA CRUZ DO CAPIBARIBE, 36 km) · INMET previsão oficial 15 dias · Open-Meteo precipitação real 7 dias",
   "estacao": {
     "codigo": "A387",
@@ -11,19 +11,19 @@
     "distancia_km": "36",
     "lat": "-7.95083333",
     "lon": "-36.22583332",
-    "medicao": "2026-12-04 1600",
+    "medicao": "2026-12-04 2300",
     "atual": {
-      "temperatura_c": 33.7,
-      "sensacao_c": 32.3,
-      "umidade_pct": 35.0,
-      "pressao_hpa": 962.2,
-      "vento_kmh": 11.5,
-      "rajada_kmh": 30.2,
-      "vento_dir_deg": 114.0,
+      "temperatura_c": 26.7,
+      "sensacao_c": 23.4,
+      "umidade_pct": 66.0,
+      "pressao_hpa": 963.8,
+      "vento_kmh": 18.7,
+      "rajada_kmh": 38.2,
+      "vento_dir_deg": 87.0,
       "chuva_mm": 0.0,
-      "radiacao_kjm2": 2744.1,
-      "temp_max_c": 35.1,
-      "temp_min_c": 33.0
+      "radiacao_kjm2": 0.0,
+      "temp_max_c": 28.6,
+      "temp_min_c": 26.7
     }
   },
   "previsao15d": [
@@ -74,9 +74,9 @@
       },
       "noite": {
         "resumo": "Poucas nuvens",
-        "temp_max": 34,
-        "temp_min": 21,
-        "vento": "Moderados",
+        "temp_max": 33,
+        "temp_min": 20,
+        "vento": "Fracos",
         "dir_vento": "SE-E",
         "icone": "51"
       }
@@ -189,7 +189,7 @@
     "temp_min": 22.0
   },
   "calculos": {
-    "eto_mm_dia": 6.67,
+    "eto_mm_dia": 5.56,
     "eto_metodo": "Hargreaves–Samani (Tmax/Tmin INMET + Ra astronômica)",
     "hidrologia": {
       "q_m3s": 1.12,
@@ -211,7 +211,7 @@
       "raio_km": 3.0
     },
     "risco_fogo": {
-      "risco_pct": 65,
+      "risco_pct": 40,
       "dias_sem_chuva": 4
     }
   }
