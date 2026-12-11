@@ -2,7 +2,7 @@
   "schema": "AIO.weather.oficial/v1",
   "site": "car01",
   "geocode": "2504074",
-  "ts": "2026-12-11T04:04:38+00:00",
+  "ts": "2026-12-11T21:09:28+00:00",
   "fonte": "INMET estação A387 (SANTA CRUZ DO CAPIBARIBE, 36 km) · INMET previsão oficial 15 dias · Open-Meteo precipitação real 7 dias",
   "estacao": {
     "codigo": "A387",
@@ -11,24 +11,51 @@
     "distancia_km": "36",
     "lat": "-7.95083333",
     "lon": "-36.22583332",
-    "medicao": "2026-12-11 0300",
+    "medicao": "2026-12-11 2000",
     "atual": {
-      "temperatura_c": 24.4,
-      "sensacao_c": 24.5,
-      "umidade_pct": 87.0,
-      "pressao_hpa": 962.0,
-      "vento_kmh": 9.7,
-      "rajada_kmh": 20.9,
-      "vento_dir_deg": 73.0,
-      "chuva_mm": 0.2,
-      "radiacao_kjm2": 0.0,
-      "temp_max_c": 25.6,
-      "temp_min_c": 24.4
+      "temperatura_c": 30.5,
+      "sensacao_c": 28.5,
+      "umidade_pct": 57.0,
+      "pressao_hpa": 958.9,
+      "vento_kmh": 17.6,
+      "rajada_kmh": 35.3,
+      "vento_dir_deg": 99.0,
+      "chuva_mm": 0.0,
+      "radiacao_kjm2": 416.4,
+      "temp_max_c": 32.3,
+      "temp_min_c": 30.4
     }
   },
   "previsao15d": [
     {
       "data": "11/12/2026",
+      "manha": {
+        "resumo": "Muitas nuvens",
+        "temp_max": 33,
+        "temp_min": 21,
+        "vento": "Fracos",
+        "dir_vento": "SE-E",
+        "icone": "34"
+      },
+      "tarde": {
+        "resumo": "Muitas nuvens com possibilidade de chuva isolada",
+        "temp_max": 33,
+        "temp_min": 21,
+        "vento": "Moderados",
+        "dir_vento": "E-SE",
+        "icone": "36"
+      },
+      "noite": {
+        "resumo": "Muitas nuvens",
+        "temp_max": 33,
+        "temp_min": 21,
+        "vento": "Moderados",
+        "dir_vento": "E-SE",
+        "icone": "56"
+      }
+    },
+    {
+      "data": "12/12/2026",
       "manha": {
         "resumo": "Muitas nuvens",
         "temp_max": 34,
@@ -38,47 +65,20 @@
         "icone": "34"
       },
       "tarde": {
-        "resumo": "Muitas nuvens com possibilidade de chuva isolada",
-        "temp_max": 34,
-        "temp_min": 20,
-        "vento": "Moderados",
-        "dir_vento": "E-SE",
-        "icone": "36"
-      },
-      "noite": {
         "resumo": "Muitas nuvens",
         "temp_max": 34,
         "temp_min": 20,
         "vento": "Fracos",
-        "dir_vento": "SE-E",
-        "icone": "56"
-      }
-    },
-    {
-      "data": "12/12/2026",
-      "manha": {
-        "resumo": "Nublado",
-        "temp_max": 35,
-        "temp_min": 20,
-        "vento": "Moderados",
         "dir_vento": "E-SE",
-        "icone": "39"
-      },
-      "tarde": {
-        "resumo": "Claro",
-        "temp_max": 35,
-        "temp_min": 20,
-        "vento": "Moderados",
-        "dir_vento": "E-SE",
-        "icone": "28"
+        "icone": "34"
       },
       "noite": {
-        "resumo": "Claro",
-        "temp_max": 35,
+        "resumo": "Poucas nuvens",
+        "temp_max": 34,
         "temp_min": 20,
         "vento": "Fracos",
         "dir_vento": "SE-E",
-        "icone": "12"
+        "icone": "51"
       }
     },
     {
@@ -181,25 +181,25 @@
       0.4,
       0.0,
       0.0,
-      2.9,
-      2.3
+      3.0,
+      1.0
     ],
     "uv_max": 9.25,
     "temp_max": 34.7,
     "temp_min": 22.5
   },
   "calculos": {
-    "eto_mm_dia": 4.16,
+    "eto_mm_dia": 6.01,
     "eto_metodo": "Hargreaves–Samani (Tmax/Tmin INMET + Ra astronômica)",
     "hidrologia": {
-      "q_m3s": 2.53,
-      "v_ms": 0.351,
+      "q_m3s": 2.3,
+      "v_ms": 0.32,
       "area_m2": 7.2,
-      "precip_recente_mm": 2.0,
-      "precip_hoje_mm": 2.3,
-      "classe": "REGIME NORMAL",
+      "precip_recente_mm": 1.4,
+      "precip_hoje_mm": 1.0,
+      "classe": "CAUDAL BAIXO",
       "rotulo": "Chuva fraca recente",
-      "vol_diario_m3": 218591
+      "vol_diario_m3": 198719
     },
     "hidrologia_metodo": "Q = A × V · A = 7,2 m² · V por pluviosidade real 3 dias",
     "arvores": {
@@ -211,7 +211,7 @@
       "raio_km": 3.0
     },
     "risco_fogo": {
-      "risco_pct": 31,
+      "risco_pct": 46,
       "dias_sem_chuva": 6
     }
   }
