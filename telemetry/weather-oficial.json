@@ -2,7 +2,7 @@
   "schema": "AIO.weather.oficial/v1",
   "site": "car01",
   "geocode": "2504074",
-  "ts": "2026-12-13T03:03:56+00:00",
+  "ts": "2026-12-13T18:07:10+00:00",
   "fonte": "INMET estação A387 (SANTA CRUZ DO CAPIBARIBE, 36 km) · INMET previsão oficial 15 dias · Open-Meteo precipitação real 7 dias",
   "estacao": {
     "codigo": "A387",
@@ -11,19 +11,19 @@
     "distancia_km": "36",
     "lat": "-7.95083333",
     "lon": "-36.22583332",
-    "medicao": "2026-12-13 0200",
+    "medicao": "2026-12-13 1700",
     "atual": {
-      "temperatura_c": 25.2,
-      "sensacao_c": 25.3,
-      "umidade_pct": 78.0,
-      "pressao_hpa": 962.8,
-      "vento_kmh": 8.6,
-      "rajada_kmh": 25.2,
-      "vento_dir_deg": 114.0,
+      "temperatura_c": 35.3,
+      "sensacao_c": 33.7,
+      "umidade_pct": 31.0,
+      "pressao_hpa": 959.4,
+      "vento_kmh": 14.4,
+      "rajada_kmh": 36.0,
+      "vento_dir_deg": 102.0,
       "chuva_mm": 0.0,
-      "radiacao_kjm2": 0.0,
-      "temp_max_c": 25.8,
-      "temp_min_c": 25.1
+      "radiacao_kjm2": 3056.2,
+      "temp_max_c": 36.0,
+      "temp_min_c": 34.4
     }
   },
   "previsao15d": [
@@ -31,54 +31,54 @@
       "data": "13/12/2026",
       "manha": {
         "resumo": "Poucas nuvens",
-        "temp_max": 34,
-        "temp_min": 20,
-        "vento": "Moderados",
+        "temp_max": 36,
+        "temp_min": 21,
+        "vento": "Fracos",
         "dir_vento": "E-W",
         "icone": "29"
       },
       "tarde": {
         "resumo": "Poucas nuvens",
-        "temp_max": 34,
-        "temp_min": 20,
+        "temp_max": 36,
+        "temp_min": 21,
         "vento": "Moderados",
-        "dir_vento": "E-SE",
+        "dir_vento": "E-W",
         "icone": "29"
       },
       "noite": {
         "resumo": "Poucas nuvens",
-        "temp_max": 34,
-        "temp_min": 20,
-        "vento": "Fracos",
-        "dir_vento": "SE-E",
+        "temp_max": 36,
+        "temp_min": 21,
+        "vento": "Moderados",
+        "dir_vento": "E-SE",
         "icone": "51"
       }
     },
     {
       "data": "14/12/2026",
       "manha": {
-        "resumo": "Encoberto",
-        "temp_max": 35,
+        "resumo": "Poucas nuvens",
+        "temp_max": 36,
         "temp_min": 20,
         "vento": "Moderados",
         "dir_vento": "E-SE",
-        "icone": "44"
+        "icone": "29"
       },
       "tarde": {
-        "resumo": "Claro",
-        "temp_max": 35,
+        "resumo": "Poucas nuvens",
+        "temp_max": 36,
         "temp_min": 20,
         "vento": "Moderados",
         "dir_vento": "E-SE",
-        "icone": "28"
+        "icone": "29"
       },
       "noite": {
-        "resumo": "Claro",
-        "temp_max": 35,
+        "resumo": "Poucas nuvens",
+        "temp_max": 36,
         "temp_min": 20,
         "vento": "Fracos",
         "dir_vento": "SE-E",
-        "icone": "12"
+        "icone": "51"
       }
     },
     {
@@ -189,7 +189,7 @@
     "temp_min": 20.3
   },
   "calculos": {
-    "eto_mm_dia": 3.21,
+    "eto_mm_dia": 5.95,
     "eto_metodo": "Hargreaves–Samani (Tmax/Tmin INMET + Ra astronômica)",
     "hidrologia": {
       "q_m3s": 1.38,
@@ -211,7 +211,7 @@
       "raio_km": 3.0
     },
     "risco_fogo": {
-      "risco_pct": 35,
+      "risco_pct": 65,
       "dias_sem_chuva": 4
     }
   }
