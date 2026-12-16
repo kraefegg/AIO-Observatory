@@ -2,10 +2,167 @@
   "schema": "AIO.weather.oficial/v1",
   "site": "car01",
   "geocode": "2504074",
-  "ts": "2026-12-16T12:38:48+00:00",
-  "fonte": "Open-Meteo precipitação real 7 dias",
-  "estacao": null,
-  "previsao15d": null,
+  "ts": "2026-12-16T21:27:21+00:00",
+  "fonte": "INMET estação A348 (CABACEIRAS, 40 km) · INMET previsão oficial 15 dias · Open-Meteo precipitação real 7 dias",
+  "estacao": {
+    "codigo": "A348",
+    "nome": "CABACEIRAS",
+    "uf": "PB",
+    "distancia_km": "40",
+    "lat": "-7.48333333",
+    "lon": "-36.28638888",
+    "medicao": "2026-12-16 2100",
+    "atual": {
+      "temperatura_c": 31.4,
+      "sensacao_c": 28.5,
+      "umidade_pct": 46.0,
+      "pressao_hpa": 966.4,
+      "vento_kmh": 20.9,
+      "rajada_kmh": 35.3,
+      "vento_dir_deg": 136.0,
+      "chuva_mm": 0.0,
+      "radiacao_kjm2": 92.2,
+      "temp_max_c": 34.1,
+      "temp_min_c": 31.4
+    }
+  },
+  "previsao15d": [
+    {
+      "data": "16/12/2026",
+      "manha": {
+        "resumo": "Muitas nuvens",
+        "temp_max": 37,
+        "temp_min": 20,
+        "vento": "Fracos",
+        "dir_vento": "E-SE",
+        "icone": "34"
+      },
+      "tarde": {
+        "resumo": "Muitas nuvens",
+        "temp_max": 37,
+        "temp_min": 20,
+        "vento": "Moderados",
+        "dir_vento": "E-SE",
+        "icone": "34"
+      },
+      "noite": {
+        "resumo": "Muitas nuvens",
+        "temp_max": 37,
+        "temp_min": 20,
+        "vento": "Moderados",
+        "dir_vento": "E-W",
+        "icone": "56"
+      }
+    },
+    {
+      "data": "17/12/2026",
+      "manha": {
+        "resumo": "Muitas nuvens",
+        "temp_max": 35,
+        "temp_min": 21,
+        "vento": "Moderados",
+        "dir_vento": "E-NE",
+        "icone": "34"
+      },
+      "tarde": {
+        "resumo": "Muitas nuvens com possibilidade de chuva isolada",
+        "temp_max": 35,
+        "temp_min": 21,
+        "vento": "Moderados",
+        "dir_vento": "E-W",
+        "icone": "36"
+      },
+      "noite": {
+        "resumo": "Muitas nuvens",
+        "temp_max": 35,
+        "temp_min": 21,
+        "vento": "Fracos",
+        "dir_vento": "E-SE",
+        "icone": "56"
+      }
+    },
+    {
+      "data": "18/12/2026",
+      "manha": {
+        "resumo": null,
+        "temp_max": null,
+        "temp_min": null,
+        "vento": null,
+        "dir_vento": null,
+        "icone": null
+      },
+      "tarde": {
+        "resumo": null,
+        "temp_max": null,
+        "temp_min": null,
+        "vento": null,
+        "dir_vento": null,
+        "icone": null
+      },
+      "noite": {
+        "resumo": null,
+        "temp_max": null,
+        "temp_min": null,
+        "vento": null,
+        "dir_vento": null,
+        "icone": null
+      }
+    },
+    {
+      "data": "19/12/2026",
+      "manha": {
+        "resumo": null,
+        "temp_max": null,
+        "temp_min": null,
+        "vento": null,
+        "dir_vento": null,
+        "icone": null
+      },
+      "tarde": {
+        "resumo": null,
+        "temp_max": null,
+        "temp_min": null,
+        "vento": null,
+        "dir_vento": null,
+        "icone": null
+      },
+      "noite": {
+        "resumo": null,
+        "temp_max": null,
+        "temp_min": null,
+        "vento": null,
+        "dir_vento": null,
+        "icone": null
+      }
+    },
+    {
+      "data": "20/12/2026",
+      "manha": {
+        "resumo": null,
+        "temp_max": null,
+        "temp_min": null,
+        "vento": null,
+        "dir_vento": null,
+        "icone": null
+      },
+      "tarde": {
+        "resumo": null,
+        "temp_max": null,
+        "temp_min": null,
+        "vento": null,
+        "dir_vento": null,
+        "icone": null
+      },
+      "noite": {
+        "resumo": null,
+        "temp_max": null,
+        "temp_min": null,
+        "vento": null,
+        "dir_vento": null,
+        "icone": null
+      }
+    }
+  ],
   "openmeteo": {
     "time": [
       "2026-12-09",
@@ -32,8 +189,8 @@
     "temp_min": 21.4
   },
   "calculos": {
-    "eto_mm_dia": null,
-    "eto_metodo": null,
+    "eto_mm_dia": 7.37,
+    "eto_metodo": "Hargreaves–Samani (Tmax/Tmin INMET + Ra astronômica)",
     "hidrologia": {
       "q_m3s": 0.79,
       "v_ms": 0.11,
@@ -53,6 +210,9 @@
       "area_ha": 573,
       "raio_km": 3.0
     },
-    "risco_fogo": null
+    "risco_fogo": {
+      "risco_pct": 41,
+      "dias_sem_chuva": 1
+    }
   }
 }
