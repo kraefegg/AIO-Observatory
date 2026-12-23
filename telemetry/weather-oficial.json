@@ -2,7 +2,7 @@
   "schema": "AIO.weather.oficial/v1",
   "site": "car01",
   "geocode": "2504074",
-  "ts": "2026-12-23T06:20:28+00:00",
+  "ts": "2026-12-23T14:08:20+00:00",
   "fonte": "INMET estação A387 (SANTA CRUZ DO CAPIBARIBE, 36 km) · INMET previsão oficial 15 dias · Open-Meteo precipitação real 7 dias",
   "estacao": {
     "codigo": "A387",
@@ -11,19 +11,19 @@
     "distancia_km": "36",
     "lat": "-7.95083333",
     "lon": "-36.22583332",
-    "medicao": "2026-12-23 0600",
+    "medicao": "2026-12-23 1300",
     "atual": {
-      "temperatura_c": 24.1,
-      "sensacao_c": 23.6,
-      "umidade_pct": 81.0,
-      "pressao_hpa": 962.4,
-      "vento_kmh": 9.7,
-      "rajada_kmh": 24.1,
-      "vento_dir_deg": 103.0,
+      "temperatura_c": 31.6,
+      "sensacao_c": 30.0,
+      "umidade_pct": 47.0,
+      "pressao_hpa": 963.1,
+      "vento_kmh": 13.0,
+      "rajada_kmh": 28.4,
+      "vento_dir_deg": 87.0,
       "chuva_mm": 0.0,
-      "radiacao_kjm2": 0.0,
-      "temp_max_c": 24.3,
-      "temp_min_c": 24.1
+      "radiacao_kjm2": 3202.7,
+      "temp_max_c": 31.6,
+      "temp_min_c": 29.7
     }
   },
   "previsao15d": [
@@ -57,28 +57,28 @@
     {
       "data": "24/12/2026",
       "manha": {
-        "resumo": "Claro",
+        "resumo": "Muitas nuvens",
         "temp_max": 36,
         "temp_min": 21,
         "vento": "Moderados",
         "dir_vento": "E-SE",
-        "icone": "28"
+        "icone": "34"
       },
       "tarde": {
-        "resumo": "Claro",
+        "resumo": "Muitas nuvens",
         "temp_max": 36,
         "temp_min": 21,
         "vento": "Moderados",
         "dir_vento": "SE-E",
-        "icone": "28"
+        "icone": "34"
       },
       "noite": {
-        "resumo": "Claro",
+        "resumo": "Muitas nuvens",
         "temp_max": 36,
         "temp_min": 21,
         "vento": "Moderados",
         "dir_vento": "SE-E",
-        "icone": "12"
+        "icone": "56"
       }
     },
     {
@@ -182,24 +182,24 @@
       0.0,
       0.0,
       0.0,
-      0.0
+      0.5
     ],
     "uv_max": 9.25,
     "temp_max": 36.4,
     "temp_min": 22.5
   },
   "calculos": {
-    "eto_mm_dia": 1.67,
+    "eto_mm_dia": 5.93,
     "eto_metodo": "Hargreaves–Samani (Tmax/Tmin INMET + Ra astronômica)",
     "hidrologia": {
-      "q_m3s": 0.72,
-      "v_ms": 0.1,
+      "q_m3s": 1.08,
+      "v_ms": 0.15,
       "area_m2": 7.2,
-      "precip_recente_mm": 0.0,
-      "precip_hoje_mm": 0,
-      "classe": "SECA",
+      "precip_recente_mm": 0.2,
+      "precip_hoje_mm": 0.5,
+      "classe": "CAUDAL BAIXO",
       "rotulo": "Seca / estiagem",
-      "vol_diario_m3": 62208
+      "vol_diario_m3": 93312
     },
     "hidrologia_metodo": "Q = A × V · A = 7,2 m² · V por pluviosidade real 3 dias",
     "arvores": {
