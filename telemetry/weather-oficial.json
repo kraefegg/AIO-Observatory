@@ -2,7 +2,7 @@
   "schema": "AIO.weather.oficial/v1",
   "site": "car01",
   "geocode": "2504074",
-  "ts": "2026-12-24T06:54:02+00:00",
+  "ts": "2026-12-24T14:30:44+00:00",
   "fonte": "INMET estação A387 (SANTA CRUZ DO CAPIBARIBE, 36 km) · INMET previsão oficial 15 dias · Open-Meteo precipitação real 7 dias",
   "estacao": {
     "codigo": "A387",
@@ -11,19 +11,19 @@
     "distancia_km": "36",
     "lat": "-7.95083333",
     "lon": "-36.22583332",
-    "medicao": "2026-12-24 0600",
+    "medicao": "2026-12-24 1400",
     "atual": {
-      "temperatura_c": 23.9,
-      "sensacao_c": 24.7,
-      "umidade_pct": 77.0,
-      "pressao_hpa": 961.2,
-      "vento_kmh": 5.4,
-      "rajada_kmh": 15.5,
-      "vento_dir_deg": 113.0,
+      "temperatura_c": 31.9,
+      "sensacao_c": 29.6,
+      "umidade_pct": 39.0,
+      "pressao_hpa": 962.2,
+      "vento_kmh": 14.4,
+      "rajada_kmh": 34.6,
+      "vento_dir_deg": 150.0,
       "chuva_mm": 0.0,
-      "radiacao_kjm2": 0.0,
-      "temp_max_c": 23.9,
-      "temp_min_c": 23.7
+      "radiacao_kjm2": 3525.8,
+      "temp_max_c": 32.3,
+      "temp_min_c": 29.9
     }
   },
   "previsao15d": [
@@ -57,28 +57,28 @@
     {
       "data": "25/12/2026",
       "manha": {
-        "resumo": "Claro",
+        "resumo": "Muitas nuvens",
         "temp_max": 34,
         "temp_min": 19,
         "vento": "Fracos",
         "dir_vento": "SE-E",
-        "icone": "28"
+        "icone": "34"
       },
       "tarde": {
-        "resumo": "Nublado",
+        "resumo": "Poucas nuvens",
         "temp_max": 34,
         "temp_min": 19,
         "vento": "Moderados",
         "dir_vento": "E-SE",
-        "icone": "39"
+        "icone": "29"
       },
       "noite": {
-        "resumo": "Claro",
+        "resumo": "Muitas nuvens",
         "temp_max": 34,
         "temp_min": 19,
         "vento": "Moderados",
         "dir_vento": "E-SE",
-        "icone": "12"
+        "icone": "56"
       }
     },
     {
@@ -189,7 +189,7 @@
     "temp_min": 22.9
   },
   "calculos": {
-    "eto_mm_dia": 1.65,
+    "eto_mm_dia": 6.73,
     "eto_metodo": "Hargreaves–Samani (Tmax/Tmin INMET + Ra astronômica)",
     "hidrologia": {
       "q_m3s": 0.85,
@@ -211,7 +211,7 @@
       "raio_km": 3.0
     },
     "risco_fogo": {
-      "risco_pct": 23,
+      "risco_pct": 43,
       "dias_sem_chuva": 0
     }
   }
