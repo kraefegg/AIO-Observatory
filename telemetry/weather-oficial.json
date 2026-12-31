@@ -2,7 +2,7 @@
   "schema": "AIO.weather.oficial/v1",
   "site": "car01",
   "geocode": "2504074",
-  "ts": "2026-12-31T09:39:45+00:00",
+  "ts": "2026-12-31T17:36:35+00:00",
   "fonte": "INMET estação A387 (SANTA CRUZ DO CAPIBARIBE, 36 km) · INMET previsão oficial 15 dias · Open-Meteo precipitação real 7 dias",
   "estacao": {
     "codigo": "A387",
@@ -11,47 +11,47 @@
     "distancia_km": "36",
     "lat": "-7.95083333",
     "lon": "-36.22583332",
-    "medicao": "2026-12-31 0900",
+    "medicao": "2026-12-31 1700",
     "atual": {
-      "temperatura_c": 22.4,
-      "sensacao_c": 23.2,
-      "umidade_pct": 82.0,
-      "pressao_hpa": 962.6,
-      "vento_kmh": 5.4,
-      "rajada_kmh": 12.6,
-      "vento_dir_deg": 123.0,
+      "temperatura_c": 33.3,
+      "sensacao_c": 31.7,
+      "umidade_pct": 40.0,
+      "pressao_hpa": 960.5,
+      "vento_kmh": 13.7,
+      "rajada_kmh": 30.6,
+      "vento_dir_deg": 59.0,
       "chuva_mm": 0.0,
-      "radiacao_kjm2": 86.9,
-      "temp_max_c": 22.4,
-      "temp_min_c": 21.9
+      "radiacao_kjm2": 1347.9,
+      "temp_max_c": 33.9,
+      "temp_min_c": 32.7
     }
   },
   "previsao15d": [
     {
       "data": "01/01/2027",
       "manha": {
-        "resumo": "Encoberto",
-        "temp_max": 37,
-        "temp_min": 20,
+        "resumo": "Poucas nuvens",
+        "temp_max": 36,
+        "temp_min": 22,
         "vento": "Fracos",
         "dir_vento": "SE-E",
-        "icone": "44"
+        "icone": "29"
       },
       "tarde": {
-        "resumo": "Encoberto com chuvisco",
-        "temp_max": 37,
-        "temp_min": 20,
+        "resumo": "Poucas nuvens",
+        "temp_max": 36,
+        "temp_min": 22,
         "vento": "Moderados",
         "dir_vento": "E-SE",
-        "icone": "45"
+        "icone": "29"
       },
       "noite": {
-        "resumo": "Encoberto",
-        "temp_max": 37,
-        "temp_min": 20,
-        "vento": "Moderados",
+        "resumo": "Muitas nuvens",
+        "temp_max": 36,
+        "temp_min": 22,
+        "vento": "Fracos",
         "dir_vento": "E-SE",
-        "icone": "44"
+        "icone": "56"
       }
     },
     {
@@ -182,24 +182,24 @@
       0.2,
       0.0,
       0.1,
-      0.0
+      0.1
     ],
     "uv_max": 9.2,
     "temp_max": 35.4,
     "temp_min": 21.9
   },
   "calculos": {
-    "eto_mm_dia": 2.51,
+    "eto_mm_dia": 4.98,
     "eto_metodo": "Hargreaves–Samani (Tmax/Tmin INMET + Ra astronômica)",
     "hidrologia": {
-      "q_m3s": 0.76,
-      "v_ms": 0.106,
+      "q_m3s": 0.84,
+      "v_ms": 0.116,
       "area_m2": 7.2,
-      "precip_recente_mm": 0.0,
-      "precip_hoje_mm": 0,
+      "precip_recente_mm": 0.1,
+      "precip_hoje_mm": 0.1,
       "classe": "SECA",
       "rotulo": "Seca / estiagem",
-      "vol_diario_m3": 65664
+      "vol_diario_m3": 72576
     },
     "hidrologia_metodo": "Q = A × V · A = 7,2 m² · V por pluviosidade real 3 dias",
     "arvores": {
@@ -211,7 +211,7 @@
       "raio_km": 3.0
     },
     "risco_fogo": {
-      "risco_pct": 32,
+      "risco_pct": 62,
       "dias_sem_chuva": 3
     }
   }
